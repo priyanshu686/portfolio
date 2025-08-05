@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Sun, Moon } from "lucide-react";
+import pic from "./assets/pic.jpg"
 
 
 export default function Portfolio() {
@@ -55,7 +56,7 @@ export default function Portfolio() {
           className="flex justify-center mb-8"
         >
           <img
-            src="assets/pic.jpg"
+            src={pic}
             alt="Profile"
             className="w-40 h-40 rounded-full border-4 border-blue-500 dark:border-blue-400 shadow-xl object-cover ring-2 ring-offset-2 ring-blue-300 dark:ring-blue-600"
           />
