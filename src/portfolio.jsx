@@ -55,7 +55,7 @@ export default function Portfolio() {
           className="flex justify-center mb-8"
         >
           <img
-            src="src/assets/pic.jpg"
+            src="assets/pic.jpg"
             alt="Profile"
             className="w-40 h-40 rounded-full border-4 border-blue-500 dark:border-blue-400 shadow-xl object-cover ring-2 ring-offset-2 ring-blue-300 dark:ring-blue-600"
           />
